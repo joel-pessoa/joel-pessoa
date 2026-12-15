@@ -11,9 +11,6 @@
   <img src="https://img.shields.io/badge/LOCATION-BRAZIL-0B1D31?style=for-the-badge&labelColor=0B1D31&color=164E63" alt="Brazil"/>
 </p>
 
-<a href="https://github.com/jonaspessoa"><img src="https://img.shields.io/badge/GitHub-Jonas%20Pessoa-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="mailto:joelmartins.1215@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
 <p><a href="./README-PT-BR.md">🇧🇷 Leia em Português</a></p>
 
 </div>
@@ -110,16 +107,12 @@ I believe in consistent progress: understanding the fundamentals, practicing reg
 
 <div align="center">
 
-<a href="https://github.com/jonaspessoa"><img src="https://img.shields.io/badge/GitHub-Jonas%20Pessoa-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="mailto:joelmartins.1215@gmail.com"><img src="https://img.shields.io/badge/Email-joelmartins.1215%40gmail.com-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Joel Pessoa"/></a>
-
-<br/><br/>
+<a href="https://joel-pessoa-portfolio.vercel.app"><img src="https://img.shields.io/badge/OPEN-MY%20PORTFOLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Open my portfolio website"/></a>
 
 <img src="https://img.shields.io/badge/INTERESTS-PROGRAMMING%20%7C%20AI%20%7C%20AUTOMATION-0B1D31?style=flat-square&color=164E63" alt="Interests"/>
 <img src="https://img.shields.io/badge/ROADMAP-2027-0B1D31?style=flat-square&color=164E63" alt="2027 roadmap"/>
 
 </div>
-
 ---
 
 <div align="center">
