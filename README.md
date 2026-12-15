@@ -108,6 +108,7 @@ I believe in consistent progress: understanding the fundamentals, practicing reg
 <div align="center">
 
 <a href="https://joel-pessoa.vercel.app/index.html"><img src="https://img.shields.io/badge/OPEN-MY%20PORTFOLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Open my portfolio website"/></a>
+<a href="https://github.com/jonaspessoa" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VISIT-JONAS%20PESSOA'S%20GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Visit Jonas Pessoa's GitHub profile"/></a>
 
 <img src="https://img.shields.io/badge/INTERESTS-PROGRAMMING%20%7C%20AI%20%7C%20AUTOMATION-0B1D31?style=flat-square&color=164E63" alt="Interests"/>
 <img src="https://img.shields.io/badge/ROADMAP-2027-0B1D31?style=flat-square&color=164E63" alt="2027 roadmap"/>
