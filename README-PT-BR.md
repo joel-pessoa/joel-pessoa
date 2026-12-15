@@ -107,7 +107,7 @@ Acredito na evolução consistente: compreender os fundamentos, praticar regular
 
 <div align="center">
 
-<a href="https://joel-pessoa-portfolio.vercel.app"><img src="https://img.shields.io/badge/ABRIR-MEU%20PORTFOLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir meu site de portfólio"/></a>
+<a href="https://joel-pessoa.vercel.app/index.html"><img src="https://img.shields.io/badge/ABRIR-MEU%20PORTFOLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir meu site de portfólio"/></a>
 
 <img src="https://img.shields.io/badge/INTERESSES-PROGRAMAÇÃO%20%7C%20IA%20%7C%20AUTOMAÇÃO-0B1D31?style=flat-square&color=164E63" alt="Interesses"/>
 <img src="https://img.shields.io/badge/PLANO-2027-0B1D31?style=flat-square&color=164E63" alt="Plano 2027"/>
