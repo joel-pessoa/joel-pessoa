@@ -91,6 +91,28 @@ I believe in learning step by step, documenting what I discover, and building a 
 
 ---
 
+## 07 / CONNECT & MORE
+
+<div align="center">
+
+<a href="https://github.com/jonaspessoa">
+  <img src="https://img.shields.io/badge/GitHub-Jonas%20Pessoa-111827?style=for-the-badge&logo=github&logoColor=white" alt="Visit Jonas Pessoa's GitHub profile"/>
+</a>
+&nbsp;
+<a href="mailto:joelmartins.1215@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LOCATION-BRAZIL-0B1D31?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Based in Brazil"/>
+<img src="https://img.shields.io/badge/INTERESTS-PROGRAMMING%20%7C%20AI%20%7C%20AUTOMATION-0B1D31?style=flat-square&color=164E63" alt="Interests: programming, AI, automation"/>
+<img src="https://img.shields.io/badge/ROADMAP-2027%20LEARNING%20JOURNEY-0B1D31?style=flat-square&color=164E63" alt="2027 learning roadmap"/>
+
+</div>
+
+---
+
 <div align="center">
 
 **Learning continuously. Exploring possibilities. Building one project at a time.**
