@@ -91,6 +91,28 @@ Acredito em aprender passo a passo, documentar descobertas e construir uma base 
 
 ---
 
+## 07 / CONTATO & MAIS
+
+<div align="center">
+
+<a href="https://github.com/jonaspessoa">
+  <img src="https://img.shields.io/badge/GitHub-Jonas%20Pessoa-111827?style=for-the-badge&logo=github&logoColor=white" alt="Visitar o perfil de Jonas Pessoa no GitHub"/>
+</a>
+&nbsp;
+<a href="mailto:joelmartins.1215@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar um e-mail"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LOCAL-BRASIL-0B1D31?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Localização: Brasil"/>
+<img src="https://img.shields.io/badge/INTERESSES-PROGRAMAÇÃO%20%7C%20IA%20%7C%20AUTOMAÇÃO-0B1D31?style=flat-square&color=164E63" alt="Interesses: programação, IA e automação"/>
+<img src="https://img.shields.io/badge/PLANO-JORNADA%20DE%20ESTUDOS%202027-0B1D31?style=flat-square&color=164E63" alt="Plano de estudos 2027"/>
+
+</div>
+
+---
+
 <div align="center">
 
 **Aprendendo continuamente. Explorando possibilidades. Construindo um projeto de cada vez.**
