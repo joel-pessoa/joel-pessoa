@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Joel Pessoa — Estudante, entusiasta de tecnologia e futuro desenvolvedor de software"/>
+<img src="./assets/banner.svg" width="100%" alt="Joel Pessoa — Tecnologia, Programação e Inovação"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1600&color=22D3EE&center=true&vCenter=true&width=720&lines=Ola%2C+eu+sou+Joel+Pessoa;Estudante+%7C+Entusiasta+de+Tecnologia;Explorando+Software%2C+IA+%26+Automacao;Aprendendo+com+Projetos" alt="Apresentação animada"/>
+<h2>JOEL PESSOA</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=22D3EE&center=true&vCenter=true&width=820&height=48&lines=Estudante+%7C+Entusiasta+de+Tecnologia;Explorando+Software%2C+IA+%26+Automacao;Criando+Projetos+e+Solucoes+Digitais;Aprendendo+na+Pratica" alt="Apresentação animada — Joel Pessoa"/>
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-APRENDENDO%20%26%20CONSTRUINDO-0B1D31?style=for-the-badge&labelColor=0B1D31&color=164E63" alt="Aprendendo e construindo"/>
@@ -19,16 +21,17 @@
 
 ## 👋 SOBRE MIM
 
-Sou **Joel Pessoa**, estudante brasileiro interessado em tecnologia, programação e inovação. Estou construindo minha base em desenvolvimento de software, explorando diferentes áreas da tecnologia e aprendendo por meio de projetos práticos.
+Sou **Joel Pessoa**, estudante brasileiro interessado em tecnologia, programação, inovação e negócios digitais. Estou desenvolvendo minha base em software enquanto exploro como tecnologia, criatividade e resolução prática de problemas podem trabalhar juntas.
 
-- 💡 Interesse em programação, inteligência artificial, automação e desenvolvimento de software.
-- 🧠 Foco no fortalecimento da lógica, resolução de problemas e fundamentos técnicos.
-- 🛠️ Aprendo experimentando, documentando ideias e construindo projetos passo a passo.
-- 🌎 Curiosidade sobre como a tecnologia pode transformar ideias em soluções digitais úteis.
+- 💻 Explorando programação, desenvolvimento de software, inteligência artificial e automação.
+- 🧠 Fortalecendo o raciocínio lógico, a resolução de problemas, a organização e os fundamentos técnicos.
+- 🛠️ Aprendendo por meio de projetos pessoais, experimentação e documentação.
+- 🌐 Interessado em desenvolvimento web, sistemas inteligentes e soluções digitais úteis.
+- 📈 Também estudo marketing digital, planejamento de conteúdo e comunicação online.
 
 ## 🧭 MINHA JORNADA DE APRENDIZADO
 
-Acredito na evolução consistente: compreender os fundamentos, praticar regularmente e aplicar o que aprendo em projetos reais. Meu planejamento está organizado por etapas, sem abandonar a prática das tecnologias estudadas anteriormente.
+Acredito na evolução consistente: compreender os fundamentos, praticar regularmente e aplicar o que aprendo em projetos. Meu roteiro de 2027 está organizado por etapas, sem abandonar a prática das tecnologias estudadas anteriormente.
 
 <div align="center">
 
@@ -42,15 +45,37 @@ Acredito na evolução consistente: compreender os fundamentos, praticar regular
 
 ## 🧰 ÁREAS DE INTERESSE
 
-<div align="center">
-
 | **ÁREA** | **O QUE ESTOU EXPLORANDO** |
 |:---|:---|
 | 💻 Programação | Lógica, resolução de problemas e fundamentos de software |
 | 🌐 Desenvolvimento web | HTML, CSS, JavaScript e conceitos modernos da web |
 | 🤖 Inteligência artificial | Conceitos de IA, sistemas inteligentes e aplicações práticas |
 | ⚙️ Automação | Ferramentas e fluxos para tornar tarefas mais eficientes |
-| 🗄️ Dados | SQL e compreensão de como as informações são estruturadas |
+| 🗄️ Dados | SQL e estruturação de informações |
+| 📣 Marketing digital | Planejamento de conteúdo, campanhas digitais e métricas |
+| 🎨 Design e comunicação | Conteúdo visual, materiais criativos e presença digital |
+
+## 🧪 ATUAÇÃO PRÁTICA
+
+### Social Media, Design Gráfico e Marketing Digital
+
+Atividades práticas e estudos independentes voltados à comunicação digital e criação de conteúdo:
+
+- Planejamento semanal de conteúdos e organização de materiais para publicação.
+- Criação de posts, stories, banners e catálogos visuais para redes sociais.
+- Elaboração de legendas e preparação de conteúdos para Instagram.
+- Estudos de impulsionamento de publicações e campanhas de anúncios em plataformas Meta.
+- Apoio à presença online de marcas por meio de comunicação criativa e organizada.
+
+### Ferramentas e conhecimentos
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-BÁSICO-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python básico"/>
+<img src="https://img.shields.io/badge/Canva-DESIGN%20CRIATIVO-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+<img src="https://img.shields.io/badge/Adobe%20Photoshop-DESIGN%20DIGITAL-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"/>
+<img src="https://img.shields.io/badge/Meta-FUNDAMENTOS%20DE%20ANÚNCIOS-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Fundamentos de anúncios Meta"/>
+<img src="https://img.shields.io/badge/Office-PRODUTIVIDADE-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office"/>
 
 </div>
 
@@ -58,23 +83,16 @@ Acredito na evolução consistente: compreender os fundamentos, praticar regular
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="Estatísticas do GitHub" width="100%"/>
-</td>
-<td width="50%" align="center">
-<img src="https://streak-stats.demolab.com?user=joel-pessoa&theme=transparent&hide_border=true&background=0B1220&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de contribuições" width="100%"/>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Linguagens mais utilizadas" width="60%"/>
-</td>
-</tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Estatísticas do GitHub" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=8&cache_seconds=86400" alt="Linguagens mais utilizadas" width="40%"/>
 
-<sub>Métricas geradas a partir da atividade pública do GitHub. O card de linguagens reflete o conteúdo dos repositórios, não o nível de domínio. Serviços externos podem apresentar atrasos ou indisponibilidade.</sub>
+<p>
+  <img src="https://img.shields.io/github/followers/joel-pessoa?label=Seguidores&style=for-the-badge&color=164E63" alt="Seguidores do GitHub"/>
+  <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="Estrelas do GitHub"/>
+</p>
+
+<sub>As estatísticas dependem dos dados públicos do GitHub e de serviços externos. O card de linguagens reflete o código detectado nos repositórios públicos, não o nível de conhecimento. Repositórios privados podem não ser representados.</sub>
+
 </div>
 
 ## 🚀 PROJETOS EM DESTAQUE
@@ -82,38 +100,50 @@ Acredito na evolução consistente: compreender os fundamentos, praticar regular
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🧠 N.E.X.U.S.</h3>
-<p><strong>Projeto pessoal principal</strong></p>
-<p>Projeto em desenvolvimento que explora software, sistemas inteligentes e ideias impulsionadas pela tecnologia.</p>
-<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-164E63?style=flat-square&logo=github&logoColor=white" alt="Em desenvolvimento"/>
+<h3>🧠 <a href="https://github.com/joel-pessoa/N.E.X.U.S.-Neural-Executive-Unified-System">N.E.X.U.S.</a></h3>
+<p><strong>Projeto pessoal principal · Em desenvolvimento</strong></p>
+<p>Projeto de assistente pessoal e produtividade para desktop que explora sistemas inteligentes, automação, monitoramento do sistema e ferramentas digitais integradas.</p>
 </td>
 <td width="50%" valign="top">
-<h3>🌐 Vertex Digital</h3>
-<p><strong>Projeto independente</strong></p>
-<p>Projeto em desenvolvimento voltado à exploração de soluções digitais e experiências baseadas em tecnologia.</p>
-<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-164E63?style=flat-square&logo=github&logoColor=white" alt="Em desenvolvimento"/>
+<h3>🌐 <a href="https://github.com/joel-pessoa/Vertex-Digital">Vertex Digital</a></h3>
+<p><strong>Projeto independente · Em desenvolvimento</strong></p>
+<p>Plataforma digital voltada a fluxos administrativos, ferramentas criativas e experiências baseadas em tecnologia.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/joel-pessoa/OpenJarvis">OpenJarvis</a></h3>
+<p><strong>Projeto de exploração</strong></p>
+<p>Exploração de inteligência artificial pessoal e execução de ferramentas inteligentes em dispositivos pessoais.</p>
+</td>
+<td width="50%" valign="top">
+<h3>💡 Experimentos pessoais</h3>
+<p><strong>Aprendizado na prática</strong></p>
+<p>Experimentos e repositórios menores usados para praticar programação, testar ideias e desenvolver fundamentos técnicos.</p>
 </td>
 </tr>
 </table>
 
 ## 🎯 FOCO ATUAL
 
-- Construir uma rotina consistente de estudos.
-- Fortalecer a lógica de programação e os fundamentos técnicos.
-- Desenvolver projetos pessoais com objetivos claros e etapas organizadas.
-- Explorar inteligência artificial, automação e desenvolvimento de software.
+- Construir uma rotina consistente de estudos e fortalecer os fundamentos técnicos.
+- Desenvolver o N.E.X.U.S. com documentação organizada e melhorias iterativas.
+- Explorar desenvolvimento web, Python, IA e automação por meio de projetos práticos.
+- Aprimorar conhecimentos de comunicação visual e marketing digital.
+- Aprender a planejar, documentar e entregar projetos passo a passo.
 
 ## 🤝 CONECTE-SE COMIGO
 
 <div align="center">
 
-<a href="https://joel-pessoa.vercel.app/index.html"><img src="https://img.shields.io/badge/ABRIR-MEU%20PORTFOLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir meu site de portfólio"/></a>
-<a href="https://github.com/jonaspessoa" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ACESSAR-GITHUB%20DO%20JONAS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Acessar perfil do GitHub de Jonas Pessoa"/></a>
+<a href="https://joel-pessoa.vercel.app/index.html"><img src="https://img.shields.io/badge/ABRIR-MEU%20PORTFÓLIO-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir meu portfólio"/></a>
+<a href="https://github.com/joel-pessoa"><img src="https://img.shields.io/badge/ACESSAR-MEU%20GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Acessar meu GitHub"/></a>
 
 <img src="https://img.shields.io/badge/INTERESSES-PROGRAMAÇÃO%20%7C%20IA%20%7C%20AUTOMAÇÃO-0B1D31?style=flat-square&color=164E63" alt="Interesses"/>
 <img src="https://img.shields.io/badge/PLANO-2027-0B1D31?style=flat-square&color=164E63" alt="Plano 2027"/>
 
 </div>
+
 ---
 
 <div align="center">
