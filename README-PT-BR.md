@@ -88,18 +88,30 @@ Estudos independentes em marketing digital e tráfego pago, incluindo fundamento
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Estatísticas do GitHub" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=8&cache_seconds=86400" alt="Linguagens mais utilizadas" width="40%"/>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Estatísticas do GitHub de Joel Pessoa" width="100%"/>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://streak-stats.demolab.com?user=joel-pessoa&theme=transparent&hide_border=true&background=0B1220&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de contribuições do GitHub" width="100%"/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=10&card_width=1000&cache_seconds=86400" alt="Linguagens mais utilizadas nos repositórios" width="100%"/>
+</td>
+</tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/github/followers/joel-pessoa?label=Seguidores&style=for-the-badge&color=164E63" alt="Seguidores do GitHub"/>
   <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="Estrelas do GitHub"/>
 </p>
 
-<sub>As estatísticas dependem dos dados públicos do GitHub e de serviços externos. O card de linguagens reflete o código detectado nos repositórios públicos, não o nível de conhecimento. Repositórios privados podem não ser representados.</sub>
+<sub>As estatísticas são geradas a partir da atividade pública do GitHub e dependem de serviços externos. O card de linguagens resume o código detectado nos repositórios; ele não representa nível de domínio. Repositórios privados podem não aparecer.</sub>
 
 </div>
-
 ## 🚀 PROJETOS EM DESTAQUE
 
 <table>
