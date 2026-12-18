@@ -83,22 +83,28 @@ Practical activities and independent learning focused on digital communication a
 **Starflix do Empreendedor Digital**  
 Independent learning in digital marketing and paid traffic, covering marketing fundamentals, campaign planning and budgeting, ad creatives, calls to action (CTA), and introductory performance metrics.
 
-## 📊 GITHUB METRICS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
+
+<!-- Contribution activity overview -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joel-pessoa&theme=github_dark" alt="GitHub contribution activity throughout the year" width="100%"/>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&custom_title=GitHub%20Overview&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="GitHub profile overview and statistics" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joel-pessoa&theme=github_dark" alt="GitHub statistics: commits, stars, pull requests and issues" width="100%"/>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="https://streak-stats.demolab.com/?user=joel-pessoa&theme=dark&hide_border=true&type=png" alt="GitHub contribution streak" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=joel-pessoa&theme=github_dark&utcOffset=-3" alt="Commit activity by hour in the local Brazil time zone" width="100%"/>
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&custom_title=Languages%20Across%20My%20Repositories&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=10&card_width=1000&cache_seconds=86400" alt="Language distribution across public repositories" width="100%"/>
+<td width="50%" align="center" valign="top">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joel-pessoa&theme=github_dark" alt="Top programming languages by repository size" width="100%"/>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joel-pessoa&theme=github_dark" alt="Top programming languages by commit activity" width="100%"/>
 </td>
 </tr>
 </table>
@@ -106,12 +112,12 @@ Independent learning in digital marketing and paid traffic, covering marketing f
 <p>
   <img src="https://img.shields.io/github/followers/joel-pessoa?label=Followers&style=for-the-badge&color=164E63" alt="GitHub followers"/>
   <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="GitHub stars"/>
-  <img src="https://img.shields.io/badge/PROFILE-PUBLIC%20ACTIVITY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Public profile activity"/>
 </p>
 
-<sub>Cards are updated by external services and may take time to reflect changes. Language statistics represent code detected in public repositories, not a proficiency assessment. If a service is temporarily unavailable, try refreshing the page later.</sub>
+<sub>Live-style summary cards generated from GitHub's available public repository and contribution data. Language charts describe code detected in repositories, not skill level. Commit-time data uses UTC−3. External services may cache results or be temporarily unavailable.</sub>
 
 </div>
+
 ## 🚀 FEATURED PROJECTS
 
 <table>
