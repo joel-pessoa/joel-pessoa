@@ -87,18 +87,30 @@ Independent learning in digital marketing and paid traffic, covering marketing f
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="GitHub statistics" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=8&cache_seconds=86400" alt="Most used languages" width="40%"/>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Joel Pessoa's GitHub statistics" width="100%"/>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://streak-stats.demolab.com?user=joel-pessoa&theme=transparent&hide_border=true&background=0B1220&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" width="100%"/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=10&card_width=1000&cache_seconds=86400" alt="Most used programming languages" width="100%"/>
+</td>
+</tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/github/followers/joel-pessoa?label=Followers&style=for-the-badge&color=164E63" alt="GitHub followers"/>
   <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="GitHub stars"/>
 </p>
 
-<sub>Statistics depend on GitHub's public data and third-party services. The language card reflects detected code in public repositories, not personal skill level. Private repositories may not be represented.</sub>
+<sub>Metrics are generated from public GitHub activity and depend on third-party services. The language card summarizes detected code in repositories; it does not measure proficiency. Private repositories may not be represented.</sub>
 
 </div>
-
 ## 🚀 FEATURED PROJECTS
 
 <table>
