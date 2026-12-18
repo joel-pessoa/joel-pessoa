@@ -89,29 +89,29 @@ Independent learning in digital marketing and paid traffic, covering marketing f
 
 <table>
 <tr>
-<td width="50%" align="center" valign="middle">
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=21600" alt="Joel Pessoa's GitHub statistics" width="100%"/>
+<td width="50%" align="center" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&custom_title=GitHub%20Overview&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="GitHub profile overview and statistics" width="100%"/>
 </td>
-<td width="50%" align="center" valign="middle">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=joel-pessoa&theme=github_dark&utcOffset=-3&animation=rise" alt="GitHub activity and productive time" width="100%"/>
+<td width="50%" align="center" valign="top">
+<img src="https://streak-stats.demolab.com/?user=joel-pessoa&theme=dark&hide_border=true&type=png" alt="GitHub contribution streak" width="100%"/>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&layout=donut&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=8&card_width=1000&cache_seconds=21600" alt="Repository language distribution" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&custom_title=Languages%20Across%20My%20Repositories&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=10&card_width=1000&cache_seconds=86400" alt="Language distribution across public repositories" width="100%"/>
 </td>
 </tr>
 </table>
 
 <p>
-  <img src="https://img.shields.io/github/followers/joel-pessoa?label=Followers&style=for-the-badge&color=164E63" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="Stars"/>
+  <img src="https://img.shields.io/github/followers/joel-pessoa?label=Followers&style=for-the-badge&color=164E63" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="GitHub stars"/>
+  <img src="https://img.shields.io/badge/PROFILE-PUBLIC%20ACTIVITY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Public profile activity"/>
 </p>
 
-<sub>These cards use third-party services and may take a few minutes to update. The activity card shows the distribution of contribution times; it is not a daily streak. The language chart reflects code detected in public repositories, not proficiency.</sub>
+<sub>Cards are updated by external services and may take time to reflect changes. Language statistics represent code detected in public repositories, not a proficiency assessment. If a service is temporarily unavailable, try refreshing the page later.</sub>
 
 </div>
-
 ## 🚀 FEATURED PROJECTS
 
 <table>
