@@ -79,6 +79,11 @@ Practical activities and independent learning focused on digital communication a
 
 </div>
 
+## 📚 COMPLEMENTARY LEARNING
+
+**Starflix do Empreendedor Digital**  
+Independent learning in digital marketing and paid traffic, covering marketing fundamentals, campaign planning and budgeting, ad creatives, calls to action (CTA), and introductory performance metrics.
+
 ## 📊 GITHUB METRICS
 
 <div align="center">
