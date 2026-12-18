@@ -84,22 +84,28 @@ Atividades práticas e estudos independentes voltados à comunicação digital e
 **Starflix do Empreendedor Digital**  
 Estudos independentes em marketing digital e tráfego pago, incluindo fundamentos de marketing, planejamento de campanhas e orçamento, criação de anúncios, chamadas para ação (CTA) e introdução às métricas de desempenho.
 
-## 📊 MÉTRICAS DO GITHUB
+## 📊 ANÁLISE DO GITHUB
 
 <div align="center">
+
+<!-- Visão geral da atividade de contribuições -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joel-pessoa&theme=github_dark" alt="Atividade de contribuições do GitHub ao longo do ano" width="100%"/>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="https://github-readme-stats.vercel.app/api?username=joel-pessoa&custom_title=GitHub%20Overview&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Visão geral das estatísticas do GitHub" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joel-pessoa&theme=github_dark" alt="Estatísticas do GitHub: commits, estrelas, pull requests e issues" width="100%"/>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="https://streak-stats.demolab.com/?user=joel-pessoa&theme=dark&hide_border=true&type=png" alt="Sequência de contribuições do GitHub" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=joel-pessoa&theme=github_dark&utcOffset=-3" alt="Atividade de commits por horário no fuso do Brasil" width="100%"/>
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-pessoa&custom_title=Languages%20Across%20My%20Repositories&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&langs_count=10&card_width=1000&cache_seconds=86400" alt="Distribuição das linguagens nos repositórios públicos" width="100%"/>
+<td width="50%" align="center" valign="top">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joel-pessoa&theme=github_dark" alt="Principais linguagens por tamanho dos repositórios" width="100%"/>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joel-pessoa&theme=github_dark" alt="Principais linguagens por atividade de commits" width="100%"/>
 </td>
 </tr>
 </table>
@@ -107,12 +113,12 @@ Estudos independentes em marketing digital e tráfego pago, incluindo fundamento
 <p>
   <img src="https://img.shields.io/github/followers/joel-pessoa?label=Seguidores&style=for-the-badge&color=164E63" alt="Seguidores do GitHub"/>
   <img src="https://img.shields.io/github/stars/joel-pessoa?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=164E63" alt="Estrelas do GitHub"/>
-  <img src="https://img.shields.io/badge/PROFILE-PUBLIC%20ACTIVITY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Atividade pública do perfil"/>
 </p>
 
-<sub>Os cards são atualizados por serviços externos e podem levar algum tempo para refletir mudanças. As linguagens representam apenas o código detectado nos repositórios públicos — não uma avaliação de proficiência. Se um serviço estiver temporariamente indisponível, tente atualizar a página mais tarde.</sub>
+<sub>Cards de resumo gerados a partir dos dados públicos disponíveis do GitHub. Os gráficos de linguagens mostram código detectado nos repositórios, não o nível de domínio. Os horários dos commits usam UTC−3. Serviços externos podem armazenar resultados em cache ou ficar temporariamente indisponíveis.</sub>
 
 </div>
+
 ## 🚀 PROJETOS EM DESTAQUE
 
 <table>
