@@ -79,6 +79,11 @@ Atividades práticas e estudos independentes voltados à comunicação digital e
 
 </div>
 
+## 📚 FORMAÇÃO COMPLEMENTAR
+
+**Starflix do Empreendedor Digital**  
+Estudos independentes em marketing digital e tráfego pago, incluindo fundamentos de marketing, planejamento de campanhas e orçamento, criação de anúncios, chamadas para ação (CTA) e introdução às métricas de desempenho.
+
 ## 📊 MÉTRICAS DO GITHUB
 
 <div align="center">
