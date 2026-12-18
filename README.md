@@ -4,7 +4,6 @@
 
 <br/>
 
-<h2>JOEL PESSOA</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=22D3EE&center=true&vCenter=true&width=820&height=48&lines=Student+%7C+Technology+Enthusiast;Exploring+Software%2C+AI+%26+Automation;Building+Projects+and+Digital+Solutions;Learning+by+Creating" alt="Animated introduction — Joel Pessoa"/>
 
